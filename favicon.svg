@@ -1,0 +1,5 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quest Bank">
+  <rect width="32" height="32" rx="7" fill="#3b66f0"/>
+  <circle cx="16" cy="15" r="6.25" fill="none" stroke="#ffffff" stroke-width="2.75"/>
+  <line x1="19.5" y1="18.5" x2="23.5" y2="22.5" stroke="#ffffff" stroke-width="2.75" stroke-linecap="round"/>
+</svg>
